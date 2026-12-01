@@ -2,24 +2,39 @@ import useAuth from "@/hooks/useAuth";
 import { Navigate, Outlet } from "react-router-dom";
 import { Spinner } from "../ui/Spinner";
 
-export const AppLayout = () => {
-    const {user, isLoading} = useAuth();
+import { SidebarProvider, SidebarInset } from "@/components/ui/sidebar";
+import { Sidebar } from "@/components/ui/sidebar";
 
-    return isLoading ? (
-        <div className="flex items-center justify-center">
-            <Spinner></Spinner>
-        </div>
-    ) : user ? (
-        <main className="flex w-full min-h-screen">
-            <Outlet/>
-        </main>
-    ) : (
-        <Navigate
-            to="/"
-            replace
-            state={{
-                redirectUrl: window.location.pathname,
-            }}
-        />
+export const AppLayout = () => {
+    const { user, isLoading } = useAuth();
+
+    if (isLoading) {
+        return (
+            <div className="flex items-center justify-center">
+                <Spinner />
+            </div>
+        );
+    }
+
+    if (!user) {
+        return (
+            <Navigate
+                to="/"
+                replace
+                state={{
+                    redirectUrl: window.location.pathname,
+                }}
+            />
+        );
+    }
+
+    return (
+        <SidebarProvider defaultOpen>
+            <Sidebar />
+
+            <SidebarInset>
+                <Outlet />
+            </SidebarInset>
+        </SidebarProvider>
     );
 };
