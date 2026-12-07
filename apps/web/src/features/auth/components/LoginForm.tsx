@@ -23,7 +23,7 @@ const LoginForm = () => {
     } = useMutation({
         mutationFn: login,
         onSuccess:() => {
-            navigate('/home', {
+            navigate('/job', {
                 replace: true
             })
         }
