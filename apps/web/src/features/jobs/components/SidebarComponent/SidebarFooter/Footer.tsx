@@ -26,10 +26,10 @@ export const Footer = () => {
         <SidebarFooter>
             <SidebarMenu>
                 <SidebarMenuItem>
-                    <SidebarMenuButton tooltip="Collapse sidebar" onClick={toggleSidebar}>
+                    {/* <SidebarMenuButton tooltip="Collapse sidebar" onClick={toggleSidebar}>
                         <ChevronsLeft />
                         <span>Collapse</span>
-                    </SidebarMenuButton>
+                    </SidebarMenuButton> */}
                 </SidebarMenuItem>
 
                 <SidebarMenuItem>

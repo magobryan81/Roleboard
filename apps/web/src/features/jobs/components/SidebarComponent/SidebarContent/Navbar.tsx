@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
-    Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupContent,
-    SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem,
-    SidebarMenuSub, SidebarMenuSubButton, SidebarMenuSubItem, SidebarRail, useSidebar,
+    SidebarGroup, SidebarGroupContent,
+    SidebarMenu, SidebarMenuButton, SidebarMenuItem,
+    SidebarMenuSub, SidebarMenuSubButton, SidebarMenuSubItem,
 } from "@/components/ui/sidebar";
 import {
-    LayoutDashboard, NotebookText, FileText, Search,
-    ChevronDown, ChevronRight, ChevronsLeft, LogOut,
+    Search,
+    ChevronDown, ChevronRight,
 } from "lucide-react";
 import { sections } from "../NavbarData.tsx";
 
@@ -17,7 +17,9 @@ export default function Navbar() {
   return (
     <SidebarGroup>
       <SidebarGroupContent>
-        <SidebarMenu>
+        <SidebarMenu
+           className="flex flex-col gap-2"
+        >
           <SidebarMenuItem>
             <SidebarMenuButton tooltip="Search">
               <Search />
@@ -35,12 +37,15 @@ export default function Navbar() {
             const Chevron = isOpen ? ChevronDown : ChevronRight;
             
             return (
-              <SidebarMenuItem key={s.label}>
+              <SidebarMenuItem 
+                key={s.label}
+              >
                 <SidebarMenuButton
                   tooltip={s.label}
                   isActive={active}
                   aria-expanded={isOpen}
                   onClick={() => setOpen((o) => ({ ...o, [s.label]: !o[s.label] }))}
+                  className="hover:bg-green-200 cursor-pointer"
                 >
                   <s.icon />
                   <span>{s.label}</span>
@@ -59,6 +64,7 @@ export default function Navbar() {
                               <SidebarMenuSubButton
                                   isActive={pathname === i.to}
                                   render={<Link to={i.to} />}
+                                  className="hover:bg-green-200 cursor-pointer"
                               >
                                   <span>{i.label}</span>
                               </SidebarMenuSubButton>
