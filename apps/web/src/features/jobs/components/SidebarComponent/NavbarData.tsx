@@ -25,7 +25,7 @@ export const sections = [
         items: [
             { label: "+ Tailor for a job", to: "/resume" },
             { label: "Master resume", to: "/resume/master" },
-            { label: "Resumes", to: "/resume/acme" }, // placeholder
+            { label: "Resumes", to: "/resume/resumes" }, // placeholder
         ],
     },
 ];
