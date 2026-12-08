@@ -1,6 +1,5 @@
 import {
-    LayoutDashboard, NotebookText, FileText, Search,
-    ChevronDown, ChevronRight, ChevronsLeft, LogOut,
+    LayoutDashboard, NotebookText, FileText,
 } from "lucide-react";
 
 export const sections = [
@@ -26,7 +25,7 @@ export const sections = [
         items: [
             { label: "+ Tailor for a job", to: "/resume" },
             { label: "Master resume", to: "/resume/master" },
-            { label: "Frontend Dev, Acme", to: "/resume/acme" }, // placeholder
+            { label: "Resumes", to: "/resume/acme" }, // placeholder
         ],
     },
 ];
