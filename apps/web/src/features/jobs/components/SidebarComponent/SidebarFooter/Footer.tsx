@@ -10,7 +10,6 @@ import useAuth, { AUTH } from "@/hooks/useAuth";
 
 export const Footer = () => {
     const { user } = useAuth();
-    const { toggleSidebar } = useSidebar();
     const navigate = useNavigate();
     const queryClient = useQueryClient();
 
@@ -25,13 +24,6 @@ export const Footer = () => {
     return (
         <SidebarFooter>
             <SidebarMenu>
-                <SidebarMenuItem>
-                    {/* <SidebarMenuButton tooltip="Collapse sidebar" onClick={toggleSidebar}>
-                        <ChevronsLeft />
-                        <span>Collapse</span>
-                    </SidebarMenuButton> */}
-                </SidebarMenuItem>
-
                 <SidebarMenuItem>
                     <div className="flex h-12 items-center gap-2 px-2">
                         <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-sidebar-accent text-sm font-bold">

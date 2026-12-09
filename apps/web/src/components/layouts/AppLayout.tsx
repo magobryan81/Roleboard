@@ -2,7 +2,7 @@ import useAuth from "@/hooks/useAuth";
 import { Navigate, Outlet } from "react-router-dom";
 import { Spinner } from "../ui/Spinner";
 
-import { SidebarProvider, SidebarInset } from "@/components/ui/sidebar";
+import { SidebarProvider, SidebarInset, SidebarTrigger } from "@/components/ui/sidebar";
 import { Sidebar } from "@/components/ui/sidebar";
 
 export const AppLayout = () => {
@@ -33,8 +33,13 @@ export const AppLayout = () => {
             <Sidebar />
 
             <SidebarInset>
-                <Outlet />
-            </SidebarInset>
+        <header className="flex h-12 items-center gap-2 border-b px-4">
+            <SidebarTrigger />
+        </header>
+        <div className="p-6">
+            <Outlet />
+        </div>
+    </SidebarInset>
         </SidebarProvider>
     );
 };

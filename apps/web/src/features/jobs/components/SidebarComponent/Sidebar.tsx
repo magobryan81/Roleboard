@@ -11,7 +11,7 @@ import {Footer} from "./SidebarFooter/Footer";
 
 export default function AppSidebar() {
     return (
-        <Sidebar>
+        <Sidebar collapsible="offcanvas">
             <SidebarHeader>
                 <Header />
             </SidebarHeader>
