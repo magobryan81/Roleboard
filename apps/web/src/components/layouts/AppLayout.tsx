@@ -4,6 +4,7 @@ import { Spinner } from "../ui/Spinner";
 
 import { SidebarProvider, SidebarInset, SidebarTrigger } from "@/components/ui/sidebar";
 import { Sidebar } from "@/components/ui/sidebar";
+import  AppSidebar  from "@/features/jobs/components/SidebarComponent/Sidebar";
 
 export const AppLayout = () => {
     const { user, isLoading } = useAuth();
@@ -30,16 +31,16 @@ export const AppLayout = () => {
 
     return (
         <SidebarProvider defaultOpen>
-            <Sidebar />
+            <AppSidebar />
 
             <SidebarInset>
-        <header className="flex h-12 items-center gap-2 border-b px-4">
-            <SidebarTrigger />
-        </header>
-        <div className="p-6">
-            <Outlet />
-        </div>
-    </SidebarInset>
+                <header className="flex h-12 items-center gap-2 border-b px-4">
+                    <SidebarTrigger />
+                </header>
+                <div className="p-6">
+                    <Outlet />
+                </div>
+             </SidebarInset>
         </SidebarProvider>
     );
 };
