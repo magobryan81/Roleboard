@@ -9,7 +9,7 @@ import {
     Search,
     ChevronDown, ChevronRight,
 } from "lucide-react";
-import { sections } from "../NavbarData.tsx";
+import { sections } from "../../../../../config/NavbarData.tsx";
 
 export default function Navbar() {
   const { pathname } = useLocation();
