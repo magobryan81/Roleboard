@@ -3,7 +3,6 @@ import { Navigate, Outlet } from "react-router-dom";
 import { Spinner } from "../ui/Spinner";
 
 import { SidebarProvider, SidebarInset, SidebarTrigger } from "@/components/ui/sidebar";
-import { Sidebar } from "@/components/ui/sidebar";
 import  AppSidebar  from "@/features/jobs/components/SidebarComponent/Sidebar";
 
 export const AppLayout = () => {
