@@ -2,7 +2,9 @@ import React from 'react'
 
 const Calendar = () => {
   return (
-    <div>Calendar</div>
+    <div>
+      <h2 className="text-2xl font-bold">Calendar</h2>
+    </div>
   )
 }
 
