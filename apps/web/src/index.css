@@ -15,6 +15,7 @@
     --color-btn-hover: #8FF063;
     --color-btn-active: #7EDB54;
     --color-btn-text: #152E2C;
+    --color-border: #D5DEE3;
 
     --color-label: #152E2C;
     --color-muted: #5B6B68;
@@ -26,13 +27,13 @@
     
 
     /* text sizes (320px to 1280px) */
-    --text-xs: clamp(0.75, 0.729rem + 0.104vw, 0.8125rem);
+    --text-xs: clamp(0.75rem, 0.729rem + 0.104vw, 0.8125rem);
     --text-xs--line-height: 1.5;
 
-    --text-sm: clamp(0.875, 0.854rem + 0.104vw, 0.9375rem);
+    --text-sm: clamp(0.875rem, 0.854rem + 0.104vw, 0.9375rem);
     --text-sm--line-height: 1.5;
 
-    --text-base: clamp(1rem, 0.985rem + 0.208vw, 1.125rem);
+    --text-base: clamp(1rem, 0.958rem + 0.208vw, 1.125rem);
     --text-base--line-height: 1.5;
 
     --text-lg: clamp(1.125rem, 1.083rem + 0.208vw, 1.25rem);
