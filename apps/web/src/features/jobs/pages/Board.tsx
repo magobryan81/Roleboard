@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/buttonshadcn";
 import CalendarRange from "../components/CalendarRange";
 import { SquareKanban, List, Table, Filter, Group, SortAsc } from "lucide-react"
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import KanbanBoard from "../components/KanbanBoard";
 
 
 const Board = () => {
@@ -23,7 +24,7 @@ const Board = () => {
           </Button>
         </div>
       </div>
-      <div className="board-content">
+      <div className="board-container flex flex-col gap-4">
         <div className="board-tab flex items-center justify-between">
           <Tabs defaultValue="preview">
               <TabsList className="gap-2">
@@ -57,6 +58,9 @@ const Board = () => {
                 </TabsTrigger>
               </TabsList>
           </Tabs>
+        </div>
+        <div className="board-content">
+          <KanbanBoard/>
         </div>
       </div>
     </div>

@@ -27,7 +27,7 @@ const CalendarRange = () => {
             {dateLabel}
         </PopoverTrigger>
         <PopoverContent
-          className="z-50 w-auto bg-popover p-0 text-popover-foreground shadow-lg"
+          className="z-50 w-auto bg-background p-0 text-popover-foreground shadow-lg"
           align="start"
           sideOffset={8}
         >
