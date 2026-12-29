@@ -45,7 +45,7 @@ export default function Navbar() {
                   isActive={active}
                   aria-expanded={isOpen}
                   onClick={() => setOpen((o) => ({ ...o, [s.label]: !o[s.label] }))}
-                  className="hover:bg-green-200 cursor-pointer"
+                  className="hover:bg-green-200 cursor-pointer text-label"
                 >
                   <s.icon />
                   <span>{s.label}</span>
@@ -64,7 +64,7 @@ export default function Navbar() {
                               <SidebarMenuSubButton
                                   isActive={pathname === i.to}
                                   render={<Link to={i.to} />}
-                                  className="hover:bg-green-200 cursor-pointer"
+                                  className="hover:bg-green-200 cursor-pointer text-label"
                               >
                                   <span>{i.label}</span>
                               </SidebarMenuSubButton>

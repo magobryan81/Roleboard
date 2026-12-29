@@ -33,7 +33,7 @@ export const AppLayout = () => {
             <AppSidebar />
 
             <SidebarInset>
-                <header className="flex h-12 items-center gap-2 border-b px-4">
+                <header className="flex h-12 items-center gap-2 border-b border-gray-200 px-4">
                     <SidebarTrigger />
                 </header>
                 <div className="p-6">

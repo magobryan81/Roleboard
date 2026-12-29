@@ -68,7 +68,7 @@ interface ColumnProps {
 // ---- Column: header plus a scrolling list of cards ----
 function Column({ title, jobs, bg }: ColumnProps) {
   return (
-    <section className="flex w-64 shrink-0 flex-col rounded-xl bg-gray-100"
+    <section className="flex w-72git shrink-0 flex-col rounded-xl bg-gray-100"
     style={{ backgroundColor: `${bg}18` }}>
       <header className="flex items-center justify-between p-3">
         <h2 className="text-sm font-medium text-gray-900">
